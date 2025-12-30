@@ -1,0 +1,14 @@
+[
+  {
+    "marka": "Hikvision",
+    "kategori": "Kamera",
+    "model": "DS-2CD2043G2-I",
+    "cozunurluk": "4MP",
+    "lens": "2.8mm",
+    "ir_mesafe": "30m",
+    "dis_ic": "Dış",
+    "poe": true,
+    "ozellikler": "AcuSense, WDR, IP67",
+    "last_update": "2025-01-01"
+  }
+]
